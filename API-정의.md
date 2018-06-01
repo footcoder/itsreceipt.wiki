@@ -14,7 +14,7 @@ pageNo | Number | 불러올 페이지 번호
 tag | String | 검색할 태그명
 period | String | 기간정보 (D : 일간, W : 주간, M : 월간)
 
-- 호출 방법 `receipts?pageNo=1&tag=30대&period=D`
+- 호출 방법 `receipts?pageNo=1&tag=30대,집사자,태그는,콤마구분&period=D`
 
 --------------------------------
 
